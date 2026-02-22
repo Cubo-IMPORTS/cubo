@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cubo Imports - Tecnología Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0f0f0f;
+color:white;
+}
+
+header{
+text-align:center;
+padding:30px;
+background:#000;
+border-bottom:1px solid #076e8b;
+}
+
+.hero{
+text-align:center;
+padding:60px 20px;
+background:linear-gradient(135deg,#000,#1a1a1a);
+}
+
+.btn{
+background:#fff;
+color:#000;
+padding:10px 20px;
+border-radius:25px;
+text-decoration:none;
+font-weight:600;
+cursor:pointer;
+border:none;
+}
+
+.btn:hover{
+background:#00c853;
+color:white;
+}
+
+.catalogo{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding:40px;
+}
+
+.card{
+background:#1a1a1a;
+border-radius:15px;
+overflow:hidden;
+border:1px solid #222;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border:1px solid #00c853;
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.descripcion{
+font-size:14px;
+color:#bbb;
+margin-bottom:15px;
+}
+
+.precio{
+font-size:20px;
+font-weight:700;
+color:#00c853;
+margin-bottom:15px;
+}
+
+#carrito{
+padding:60px 20px;
+text-align:center;
+background:#111;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+color:#777;
+border-top:1px solid #222;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <header>
+    <h1>CATÁLOGO</h1>
+</header>
+
+</header>
+<section class="hero">
+<h2>Potencia y Sonido Sin Límites</h2>
+<img src="logo.png" alt="Logo de la tienda" class="logo" width="250">
+
+</section>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CUBOIMPORTS</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#0f0f0f;
+    color:white;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#00F5FF;
+}
+
+.catalogo{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1c1c1c;
+    border-radius:12px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,255,255,0.2);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.precio{
+    font-size:18px;
+    color:#00ff88;
+    margin:10px 0;
+}
+
+.btn{
+    background:#A020F0;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#7a16c4;
+}
+
+.carrito{
+    margin-top:40px;
+    background:#1c1c1c;
+    padding:20px;
+    border-radius:12px;
+}
+
+.btn-finalizar{
+    background:#25D366;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.btn-eliminar{
+    background:red;
+    color:white;
+    border:none;
+    padding:4px 8px;
+    border-radius:4px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🛍️ CUBOIMPORTS</h1>
+
+<section class="catalogo">
+
+<!-- PRODUCTOS -->
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" onclick="cerrarImagen()">
+  <img id="imagenExpandida">
+</div>
+
+<style>
+.lightbox{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.9);
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+}
+
+.lightbox img{
+  max-width:90%;
+  max-height:90%;
+  border-radius:12px;
+  animation:zoom 0.3s ease;
+}
+
+@keyframes zoom{
+  from{ transform:scale(0.7); opacity:0; }
+  to{ transform:scale(1); opacity:1; }
+}
+</style>
+
+<script>
+function expandirImagen(img){
+  document.getElementById("imagenExpandida").src = img.src;
+  document.getElementById("lightbox").style.display = "flex";
+}
+
+function cerrarImagen(){
+  document.getElementById("lightbox").style.display = "none";
+}
+</script>
+<div class="card">
+<img src="product0.jpg" onclick="expandirImagen(this)">
+<h3>Cargador Lightning 25W</h3>
+<p>Carga rápida con protección inteligente.</p>
+<div class="precio">$20</div>
+<button class="btn" onclick="agregarAlCarrito('Cargador Lightning 25W',20)">Comprar</button>
+</div>
+
+<div class="card">
+<img src="producto1.jpg" onclick="expandirImagen(this)">
+<h3>Cargador Tipo C 35W</h3>
+<p>Carga rápida inteligente con protección contra sobrecarga.</p>
+<div class="precio">$20</div>
+<button class="btn" onclick="agregarAlCarrito('Cargador Tipo C 35W',20)">Comprar</button>
+</div>
+
+<div class="card">
+<img src="producto2.jpg" onclick="expandirImagen(this)">
+<h3>AirPods 4gen</h3>
+<p>Audio de alta fidelidad con diseño ergonómico premium.</p>
+<div class="precio">$30</div>
+<button class="btn" onclick="agregarAlCarrito('AirPods 4gen',30)">Comprar</button>
+</div>
+
+<div class="card">
+<img src="producto3.jpg" onclick="expandirImagen(this)">
+<h3>AirPods Pro 2Gen</h3>
+<p>Sonido envolvente con diseño moderno.</p>
+<div class="precio">$35</div>
+<button class="btn" onclick="agregarAlCarrito('AirPods Pro 2Gen',35)">Comprar</button>
+</div>
+
+<div class="card">
+<img src="product4.jpg" onclick="expandirImagen(this)">
+<h3>Airfuze 30.000 Puffs</h3>
+<p>Vape desechable de alta gama.</p>
+<div class="precio">$15</div>
+<button class="btn" onclick="agregarAlCarrito('Airfuze 30.000 Puffs',15)">Comprar</button>
+</div>
+
+<div class="card">
+<img src="product5.jpg" onclick="expandirImagen(this)">
+<h3>Snoopy 15.000 Puffs</h3>
+<p>Dispositivo de larga duración.</p>
+<div class="precio">$16</div>
+<button class="btn" onclick="agregarAlCarrito('Snoopy 15.000 Puffs',16)">Comprar</button>
+</div>
+
+<div class="card">
+<img src="product6.jpg" onclick="expandirImagen(this)">
+<h3>Hulk 8.000 Puffs</h3>
+<p>Diseño llamativo y gran vapor.</p>
+<div class="precio">$9</div>
+<button class="btn" onclick="agregarAlCarrito('Hulk 8.000 Puffs',9)">Comprar</button>
+</div>
+
+<div class="card">
+<img src="product7.jpg" onclick="expandirImagen(this)">
+<h3>Priv Bar 15.000 Puffs</h3>
+<p>Alto rendimiento y sabores intensos.</p>
+<div class="precio">$18</div>
+<button class="btn" onclick="agregarAlCarrito('Priv Bar 15.000 Puffs',18)">Comprar</button>
+</div>
+
+<div class="card">
+<img src="product8.jpg" onclick="expandirImagen(this)">
+<h3>Minoxidil 5%</h3>
+<p>Estimula el crecimiento de la barba.</p>
+<div class="precio">$10</div>
+<button class="btn" onclick="agregarAlCarrito('Minoxidil 5%',10)">Comprar</button>
+</div>
+
+</section>
+
+<!-- CARRITO -->
+
+<div class="carrito">
+<h2>🛒 Carrito</h2>
+<div id="listaCarrito"></div>
+<h3>Total: $<span id="total">0</span></h3>
+
+<button onclick="vaciarCarrito()" class="btn">Vaciar</button>
+<button onclick="finalizarCompra()" class="btn-finalizar">✅ Finalizar Compra</button>
+</div>
+
+<script>
+let carrito = [];
+
+function agregarAlCarrito(nombre, precio){
+    let producto = carrito.find(p => p.nombre === nombre);
+
+    if(producto){
+        producto.cantidad += 1;
+    } else {
+        carrito.push({nombre, precio, cantidad:1});
+    }
+
+    actualizarCarrito();
+}
+
+function actualizarCarrito(){
+    let lista = document.getElementById("listaCarrito");
+    let total = 0;
+    lista.innerHTML = "";
+
+    carrito.forEach((producto,index)=>{
+        let subtotal = producto.precio * producto.cantidad;
+        total += subtotal;
+
+        lista.innerHTML += `
+            <p>
+                ${producto.nombre} x${producto.cantidad} = $${subtotal}
+                <button class="btn-eliminar" onclick="eliminarProducto(${index})">X</button>
+            </p>
+        `;
+    });
+
+    document.getElementById("total").innerText = total;
+}
+
+function eliminarProducto(index){
+    carrito.splice(index,1);
+    actualizarCarrito();
+}
+
+function vaciarCarrito(){
+    carrito = [];
+    actualizarCarrito();
+}
+
+function finalizarCompra(){
+
+    if(carrito.length === 0){
+        alert("El carrito está vacío");
+        return;
+    }
+
+    let mensaje = "Hola CUBOIMPORTS, quiero pedir:%0A%0A";
+    let total = 0;
+
+    carrito.forEach(producto=>{
+        let subtotal = producto.precio * producto.cantidad;
+        total += subtotal;
+        mensaje += producto.nombre + " x" + producto.cantidad + " = $" + subtotal + "%0A";
+    });
+
+    mensaje += "%0ATotal: $" + total;
+
+    let telefono = "573234531663";
+    let url = "https://wa.me/" + telefono + "?text=" + mensaje;
+
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
+
+</section>
+
+
+<h2>Tambien puedes contactarte con nosotros </h2>
+
+<a  href="https://wa.me/573234531663?text=Hola%20quiero%20información" target="_blank" class="btn-whatsapp">
+  💼 Contactar por WhatsApp Business
+  <style>
+.btn-whatsapp {
+  background-color: #1877F2; /* Azul moderno */
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+  background-color: #0f5ec7;
+  transform: scale(1.05);
+}
+</style>
+</a>
+<footer>
+© 2026 Cubo Imports | Todos los derechos reservados
+</footer>
+
+<script>
+let carrito = [];
+let total = 0;
+
+function agregarAlCarrito(nombre, precio){
+carrito.push({nombre,precio});
+total += precio;
+actualizarCarrito();
+}
+
+function actualizarCarrito(){
+const lista = document.getElementById("lista-carrito");
+lista.innerHTML = "";
+
+carrito.forEach(producto=>{
+let li = document.createElement("li");
+li.textContent = producto.nombre + " - $" + producto.precio;
+lista.appendChild(li);
+});
+
+document.getElementById("total").textContent = "Total: $" + total;
+}
+
+function finalizarCompra(){
+if(carrito.length === 0){
+alert("Tu carrito está vacío.");
+return;
+}
+
+alert("Gracias por tu compra 🎉 Total: $" + total);
+carrito = [];
+total = 0;
+actualizarCarrito();
+}
+</script>
+
+</body>
+</html>
